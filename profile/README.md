@@ -1,5 +1,7 @@
 Short answer first: ByteLixir is a bandwidth-sharing app that does pay, with a 4.6 Trustpilot score from roughly 290 reviews as of December 2026 and multiple users posting confirmed withdrawals. But it pays in crypto only, most people earn between $2 and $15 a month, and there's a documented withdrawal bug that cost one user an entire TON balance. It's a reasonable side app, not a side income.
 
+<img width="3191" height="1610" alt="image" src="https://github.com/user-attachments/assets/c03c12e6-c55d-4a88-8d92-6b7df17dc02d" />
+
 > **Quick verdict:** If you already run bandwidth apps like Honeygain, only use Windows or Android, and have a crypto wallet you control, ByteLixir is worth adding as a second app. If you want PayPal payouts or use a Mac or iPhone, skip it. Sign-up comes with a $1 bonus through a referral link, and the reported minimum payout is $2, so you can test the full withdrawal cycle cheaply. 👉 [Create a ByteLixir account and claim the $1 sign-up bonus](https://bytelixir.com/r/JH00GBNGFAD6)
 
 ## ByteLixir at a glance
